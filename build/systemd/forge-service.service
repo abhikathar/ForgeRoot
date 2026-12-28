@@ -1,0 +1,16 @@
+[Unit]
+Description=ForgeRoot build-artifact processing service
+After=network.target
+
+[Service]
+Type=simple
+User=forge
+Group=forge
+WorkingDirectory=/opt/forge
+EnvironmentFile=/etc/forge/service.env
+ExecStart=/opt/forge/venv/bin/python3 /opt/forge/forge-service.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

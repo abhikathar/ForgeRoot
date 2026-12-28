@@ -1,0 +1,6 @@
+[Unit]
+Description=ForgeRoot pipeline orchestrator (one-shot)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/forge-orchestrator.py

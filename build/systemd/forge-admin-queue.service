@@ -1,0 +1,6 @@
+[Unit]
+Description=ForgeRoot restore-queue processor (one-shot)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/forge-admin --process-queue

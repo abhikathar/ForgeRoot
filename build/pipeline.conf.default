@@ -1,0 +1,6 @@
+# ForgeRoot pipeline configuration
+# Managed by operators only. Read by forge-orchestrator after each
+# restore cycle.
+#
+# post_hook = <shell command to run after a restore completes>
+# Left unset by default -- no automatic post-processing.
