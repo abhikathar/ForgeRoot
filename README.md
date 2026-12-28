@@ -1,6 +1,5 @@
 # ForgeRoot
-
-**Candidate:** Abhishek Kathar
+Abhishek Kathar (4bh1.k)
 **Domain:** Linux Exploitation
 **Operating system:** Ubuntu 24.04 LTS
 **Difficulty:** Medium
@@ -104,8 +103,7 @@ scratch between solve attempts.
 ForgeRoot/
 ├── README.md                 (this file)
 ├── build/                    setup.sh, reset.sh, healthcheck.sh, source, systemd units
-├── writeup/                  offensive challenge writeup (PoC screenshots)
-├── video/                    complete attack-chain walkthrough (MP4)
+├── writeup/                  offensive challenge writeup (PoC screenshots)                
 ├── attribution/              references and originality declaration
 └── evaluator/                solutions, credentials, flag -- evaluator use only
 ```
